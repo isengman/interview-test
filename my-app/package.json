@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "preinstall": "node setup.js",
+    "preinstall": "node setup.js"
   },
   "dependencies": {
     "next": "16.5.1",
